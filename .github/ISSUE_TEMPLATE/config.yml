@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Definition of Ready (DoR)
+    url: https://github.com/jaycanezo/URBANPULSE_GROUP11_IT317_G5_v2/blob/main/docs/agile/Definition_of_Ready.md
+    about: Check all Planning & Development DoR gates before pulling stories into a Sprint.
+  - name: Definition of Done (DoD)
+    url: https://github.com/jaycanezo/URBANPULSE_GROUP11_IT317_G5_v2/blob/main/docs/agile/Definition_of_Done.md
+    about: Check all DoD criteria before marking any story or deliverable Done.
