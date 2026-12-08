@@ -59,6 +59,9 @@ See [docs/backlog/README.md](./docs/backlog/README.md) for dependency chains and
 
 ## Kanban + Sprint (Scrumban) Workflow
 
+- **Live Project Board:** [URBANPULSE_GROUP11_IT317_G5_v2 (Kanban & Sprints)](https://github.com/users/jaycanezo/projects/2)
+  - [Current Sprint (Kanban Board)](https://github.com/users/jaycanezo/projects/2/views/2) · [Kanban Backlog](https://github.com/users/jaycanezo/projects/2/views/1) · [Sprint Planning](https://github.com/users/jaycanezo/projects/2/views/5) · [Roadmap](https://github.com/users/jaycanezo/projects/2/views/4) · [Team Items](https://github.com/users/jaycanezo/projects/2/views/3)
+
 We combine **time-boxed Sprints** (`Sprint` Iteration field) with a **5-stage Kanban flow**:
 
 ```text

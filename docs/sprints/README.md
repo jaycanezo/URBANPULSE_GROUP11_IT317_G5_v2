@@ -1,5 +1,7 @@
 # Sprint & Kanban Workflow Guide — UrbanPulse
 
+**Live Project Board:** [URBANPULSE_GROUP11_IT317_G5_v2](https://github.com/users/jaycanezo/projects/2)
+
 UrbanPulse uses a **Scrumban (Sprint + Kanban)** workflow in GitHub Projects so the team gets time-boxed delivery cadences (**Sprints**) alongside continuous visual flow (**Kanban**).
 
 ---
